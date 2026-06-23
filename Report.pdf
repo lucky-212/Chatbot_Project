@@ -1,0 +1,10 @@
+A simple report should contain:
+Title
+Introduction
+Objective
+Tools Used (Python, Google Colab, Scikit-learn)
+Dataset Description (intents.json)
+Methodology
+Training Process
+Results (screenshots)
+Conclusion
